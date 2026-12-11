@@ -19,8 +19,7 @@ for r in repos:
         continue
     desc = (r["description"] or "").strip()
     link = r["homepage"] or r["html_url"]
-    date = r["pushed_at"][:10]
-    lines.append(f"- [**{r['name']}**]({link}) — {desc} <sub>({date})</sub>" if desc else f"- [**{r['name']}**]({link}) <sub>({date})</sub>")
+    lines.append(f"- [**{r['name']}**]({link}) — {desc}" if desc else f"- [**{r['name']}**]({link})")
     if len(lines) == 5:
         break
 block = "\n".join(lines) or "- New projects coming soon"

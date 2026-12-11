@@ -18,15 +18,10 @@
 
 I build small, reliable software, automations and AI tools that save time.
 
-#### Now
-
-- Shipping small tools and automations
-- Growing my [website](https://ibrokhim786.github.io)
-
-#### Latest work
+#### Projects
 
 <!-- latest:start -->
-- [**Ibrokhim786.github.io**](https://ibrokhim786.github.io) — Personal website of Ibrokhim Kuysinboev. <sub>(2026-12-11)</sub>
+- [**Ibrokhim786.github.io**](https://ibrokhim786.github.io) — Personal website of Ibrokhim Kuysinboev.
 <!-- latest:end -->
 
 #### How I work
