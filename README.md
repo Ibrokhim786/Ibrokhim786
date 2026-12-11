@@ -16,7 +16,7 @@
 
 ### Hi, I'm Ibrokhim
 
-I build small, reliable software and automations that save time.
+I build small, reliable software, automations and AI tools that save time.
 
 #### Now
 
