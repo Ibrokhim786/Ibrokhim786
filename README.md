@@ -37,8 +37,9 @@ rule: simple beats clever
 #### Projects
 
 <!-- latest:start -->
-- [**declutter**](https://github.com/Ibrokhim786/declutter) — Sort a messy folder into tidy subfolders. Preview first, undo anytime.
 - [**Ibrokhim786.github.io**](https://ibrokhim786.github.io) — Personal website of Ibrokhim Kuysinboev.
+- [**moneymap**](https://ibrokhim786.github.io/moneymap/) — See where your money goes. Drop in a bank CSV: income, spending, subscriptions and trends. Nothing leaves your browser.
+- [**declutter**](https://github.com/Ibrokhim786/declutter) — Sort a messy folder into tidy subfolders. Preview first, undo anytime.
 <!-- latest:end -->
 
 #### Toolkit
